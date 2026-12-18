@@ -1,0 +1,90 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aiss Store - Digital Store</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: #0b1020;
+      color: white;
+      font-family: Arial, sans-serif;
+    }
+    header {
+      padding: 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: #111a2e;
+    }
+    header h2 { color: #70a5ff; }
+    .hero {
+      padding: 65px 20px;
+      text-align: center;
+    }
+    .hero h1 { font-size: 36px; }
+    .hero p { color: #aab4c8; }
+    .btn {
+      display: inline-block;
+      padding: 12px 22px;
+      background: #3478f6;
+      color: white;
+      border-radius: 8px;
+      text-decoration: none;
+    }
+    .products {
+      padding: 20px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+      gap: 15px;
+    }
+    .card {
+      background: #151f34;
+      padding: 20px;
+      border-radius: 12px;
+    }
+    .price { color: #70a5ff; }
+    footer {
+      text-align: center;
+      padding: 25px;
+      color: #8995aa;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h2>AISS STORE</h2>
+    <span>Digital Products</span>
+  </header>
+
+  <section class="hero">
+    <h1>Your Digital Needs, One Place.</h1>
+    <p>Selamat datang di Aiss Store.</p>
+    <a href="#produk" class="btn">Lihat Produk</a>
+  </section>
+
+  <h2 style="text-align:center">Produk Kami</h2>
+  <section class="products" id="produk">
+    <div class="card">
+      <h3>Produk Digital 1</h3>
+      <p>Deskripsi produk digital.</p>
+      <h3 class="price">Rp10.000</h3>
+      <a class="btn" href="#kontak">Pesan</a>
+    </div>
+    <div class="card">
+      <h3>Produk Digital 2</h3>
+      <p>Deskripsi produk digital.</p>
+      <h3 class="price">Rp15.000</h3>
+      <a class="btn" href="#kontak">Pesan</a>
+    </div>
+  </section>
+
+  <footer id="kontak">
+    <p>AISS STORE © 2026</p>
+    <p>Digital Products & Services</p>
+  </footer>
+</body>
+</html>
