@@ -1,0 +1,117 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Admin Dashboard - Aiss Store</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;background:#090e1b;color:white;
+ font-family:Arial,sans-serif
+}
+header{
+ background:#111a2d;padding:20px;
+ border-bottom:1px solid #263651
+}
+header h2{color:#70a5ff;margin:0}
+.container{padding:22px;max-width:900px;margin:auto}
+.card{
+ background:#151f34;padding:20px;
+ border:1px solid #293956;
+ border-radius:12px;margin-bottom:16px
+}
+.stats{
+ display:grid;
+ grid-template-columns:repeat(auto-fit,minmax(130px,1fr));
+ gap:12px
+}
+.number{font-size:26px;color:#70a5ff;font-weight:bold}
+table{width:100%;border-collapse:collapse}
+th,td{
+ text-align:left;padding:12px;
+ border-bottom:1px solid #293956;
+ font-size:13px
+}
+th{color:#70a5ff}
+.status{color:#f5c76a}
+.back{
+ display:inline-block;background:#3478f6;
+ color:white;padding:12px 18px;
+ border-radius:8px;text-decoration:none
+}
+.note{color:#9caac0;font-size:13px}
+</style>
+</head>
+<body>
+
+<header>
+ <h2>AISS STORE</h2>
+ <p>Admin Dashboard</p>
+</header>
+
+<main class="container">
+
+ <h2>Dashboard Overview</h2>
+ <p class="note">Ringkasan contoh tampilan admin.</p>
+
+ <section class="stats">
+  <div class="card">
+   <p>Total Pesanan</p>
+   <div class="number">0</div>
+  </div>
+
+  <div class="card">
+   <p>Menunggu</p>
+   <div class="number">0</div>
+  </div>
+
+  <div class="card">
+   <p>Selesai</p>
+   <div class="number">0</div>
+  </div>
+ </section>
+
+ <section class="card">
+  <h3>Manajemen Pesanan</h3>
+  <table>
+   <thead>
+    <tr>
+     <th>ID</th>
+     <th>Produk</th>
+     <th>Total</th>
+     <th>Status</th>
+    </tr>
+   </thead>
+   <tbody>
+    <tr>
+     <td>-</td>
+     <td>Belum ada pesanan</td>
+     <td>-</td>
+     <td class="status">-</td>
+    </tr>
+   </tbody>
+  </table>
+ </section>
+
+ <section class="card">
+  <h3>Manajemen Produk</h3>
+  <p class="note">
+   Produk dapat dikelola melalui sistem katalog
+   setelah backend dihubungkan.
+  </p>
+ </section>
+
+ <section class="card">
+  <h3>Status Website</h3>
+  <p>Nama toko: Aiss Store</p>
+  <p>Status tampilan: Aktif</p>
+  <p>Metode pembayaran: QRIS & E-Wallet</p>
+ </section>
+
+ <a href="index.html" class="back">Kembali ke Store</a>
+
+</main>
+</body>
+</html>
